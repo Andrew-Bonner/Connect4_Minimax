@@ -51,7 +51,7 @@ The **Minimax algorithm** is used for:
 
 ---
 
-## ⚡ Alpha-Beta Pruning
+## Alpha-Beta Pruning
 To improve performance, **Alpha-Beta pruning** is used to:
 - Eliminate branches of the game tree that cannot influence the final decision
 - Reduce the number of states evaluated
